@@ -4,6 +4,10 @@
   <em>welcome I guess.</em>
 </p>
 
+<p align="center">
+  <img src="retro.jpg" alt="Synthwave Retrowave Banner" width="100%" style="border-radius: 8px;">
+</p>
+
 ---
 
 ### 🌐 Connect with Me
