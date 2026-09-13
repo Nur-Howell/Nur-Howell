@@ -29,6 +29,11 @@
   <a href="mailto:nur2howell@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <!-- Discord -->
+  <a href="https://discord.gg/ymdhFjUCH">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+
 
 ---
 
