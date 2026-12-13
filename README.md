@@ -42,7 +42,7 @@
 <br><br>
 
 <!-- TYPING SVG (ARCADE NEON) -->
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=15&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=920&lines=SYSTEMATIC+INDIVIDUAL+%E2%80%A2+BE+GEEKED;TECHNICAL+SUPPORT+%E2%86%92+PLATFORM+ENGINEERING;LINUX+%E2%80%A2+CONTAINERS+%E2%80%A2+OBSERVABILITY+%E2%80%A2+AUTOMATION;50+TABS+OPEN+%E2%80%A2+STILL+ROUTING+TRAFFIC" alt="Arcade Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=15&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=920&lines=SYSTEMATIC+INDIVIDUAL+%E2%80%A2+BE+GEEKED;TECHNICAL+SUPPORT+SPECIALIST+1;LINUX+%E2%80%A2+CONTAINERS+%E2%80%A2+OBSERVABILITY+%E2%80%A2+AUTOMATION;50+TABS+OPEN+%E2%80%A2+STILL+ROUTING+TRAFFIC" alt="Arcade Typing SVG" />
 
 <br>
 
@@ -152,7 +152,7 @@
 <br><br>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nur-Howell&theme=synthwave&hide_border=true&layout=donut" width="44%" />
-<img src="https://github-profile-activity-graph.vercel.app/graph?username=Nur-Howell&theme=rogue&hide_border=true&bg_color=0D0221&color=00F5D4&line=FF2A85&point=FEE440" width="54%" />
+
 
 </div>
 
